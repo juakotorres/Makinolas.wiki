@@ -1,0 +1,1 @@
+Buen tutorial para empezar con LibGDX + Box2D: [Link al Tutorial](http://williammora.com/a-running-game-with-libgdx-part-1/)
