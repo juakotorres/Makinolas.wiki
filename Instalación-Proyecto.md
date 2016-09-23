@@ -1,30 +1,29 @@
-Wena Cabros!!!  
+## Introducción
 
-Vamos a cambiar el framework, para trabajar bien con github. Usaremos Box2D con libGDX, estos se programan en JAVA.   
+Este proyecto usa Box2D con LibGDX, el cual viene dentro de Gradle.
 
-Para instalar el proyecto necesitan el SDK de Android, la página [SDK_tools](https://developer.android.com/studio/index.html#downloads).   
-Descargar el proyecto haciendo un git pull, una vez con el proyecto descargado lo importan con Gradle, y deben agregar el path de android-SDK dependiendo de su IDLE.   
+## Dependencias
+* Android SDK
+* Java SE 8
 
-El proyecto esta en JAVA, saludos.
-
-___
-Este proyecto usa Box2D con LibGDX, las que vienen dentro de Gradle.
-
-Dependencias
-
-Android SDK
-Java SE 8
-
-Instrucciones de instalación de dependencias:
+## Instrucciones de instalación de dependencias:
 
 Para instalar el proyecto se requiere tener Android SDK (https://developer.android.com/studio/index.html#downloads).
 
-TODO
+Al descargarlo, se requiere seleccionar:
 
-Importación del proyecto:
+* Android SDK Build-tools Rev. 23.0.1
+* Android 6.0 (API 23) > SDK Platform
 
-TODO
+Finalmente, se requiere crear un archivo _local.properties_ en la carpeta _root_ del proyecto, con el siguiente contenido:
+`sdk.dir=/opt/android-sdk`
 
-Configuración del proyecto (para Eclipse IDE):
+Nota: Cambiar `/opt/android-sdk/` por el lugar donde fue instalado Android SDK.
+
+## Importación del proyecto (Eclipse IDE):
+
+En el _Workspace_ elegido, importar el proyecto como **Gradle Project**. El proceso es (casi) automático, por lo que solo hay que hacer Next hasta que Eclipse descargue los JAR de Gradle.
+
+## Configuración del proyecto (Eclipse IDE):
 
 TODO
